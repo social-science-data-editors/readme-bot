@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 — 2026-12-21
+
+- Docs (install page): clarify that nothing is sent to the Data Editors, but the AI assistant itself may send parts of the package to its provider (e.g. Anthropic, OpenAI).
+
 ## 0.1.0 — 2026-11-13
 
 - First version of the `readme-review` skill: structure, content, and style checks against Template README v1.2; optional `README-ai-edited` copy when the package is available.
