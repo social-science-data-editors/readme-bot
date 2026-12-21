@@ -17,8 +17,8 @@ The Template is a suggestion, not a gate. The skill reports differences and, whe
 
 ## Use it
 
-- **Claude Code**: copy `skills/readme-review/` into `.claude/skills/` (project) or `~/.claude/skills/` (user). Then ask: "Review the README in this package."
-- **claude.ai**: download `readme-review.zip` from the latest release (or run `scripts/build.sh`) and upload it under Settings → Capabilities → Skills.
+- **Coding agents**: tell the agent to install the skill from `https://github.com/social-science-data-editors/readme-bot/tree/main/skills/readme-review`. Then ask: "Review the README in this package."
+- **Chat tools with skill upload**: download `readme-review.zip` from the latest release (or run `scripts/build.sh`) and upload it in the tool's skills settings.
 - **Other chat tools**: paste [`prompts/readme-review-prompt.md`](prompts/readme-review-prompt.md), then attach the README and, if possible, the package or its file listing.
 
 ## Repository layout

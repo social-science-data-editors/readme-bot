@@ -19,20 +19,22 @@ Pick the card that matches your tool. Links always point to the current version.
 ::::{grid} 1 1 3 3
 :class: col-page-right
 
-:::{card} Claude Code (or another agent that reads skills)
-:header: Coding agent
+:::{card} Coding agent
+:header: Agent that reads skills
 
-1. Copy the folder [`skills/readme-review/`](https://github.com/social-science-data-editors/readme-bot/tree/main/skills/readme-review) into `.claude/skills/` in the package, or into `~/.claude/skills/` for all projects.
+Tell your agent: _"Install the skill at https://github.com/social-science-data-editors/readme-bot/tree/main/skills/readme-review"_
+
+The agent knows where it keeps skills. To do it by hand, copy the [`skills/readme-review/`](https://github.com/social-science-data-editors/readme-bot/tree/main/skills/readme-review) folder into your agent's skills folder.
 :::
 
-:::{card} claude\.ai
+:::{card} Chat with skill upload
 :header: Chat with skills
 
 1. Download [`readme-review.zip`](https://github.com/social-science-data-editors/readme-bot/releases/latest/download/readme-review.zip) (latest release).
-2. Settings → Capabilities → Skills → upload the zip.
+2. Upload the zip in your tool's skills settings.
 :::
 
-:::{card} ChatGPT, Gemini, Copilot, others
+:::{card} Any other chatbot
 :header: Any chatbot
 
 1. Download [`readme-review-prompt.md`](https://github.com/social-science-data-editors/readme-bot/blob/main/prompts/readme-review-prompt.md).

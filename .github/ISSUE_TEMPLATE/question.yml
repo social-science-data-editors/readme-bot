@@ -21,9 +21,9 @@ body:
     attributes:
       label: Which AI tool are you using?
       options:
-        - Claude Code or another coding agent (skill folder)
-        - claude.ai (skill zip)
-        - ChatGPT, Gemini, Copilot, or another chatbot (prompt file)
+        - Coding agent (skill folder)
+        - Chat tool with skill upload (skill zip)
+        - Other chatbot (prompt file)
         - Not using it yet
         - Other
     validations:

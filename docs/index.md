@@ -24,7 +24,7 @@ Social Science Data Editors · Skill v{eval}`site["skill_version"]` · test vers
 
 ## readme-bot
 
-An AI skill that reviews the README of a replication package against the [Template README](https://social-science-data-editors.github.io/template_README/template-README.html), and tells you what a replicator would miss. Works with Claude, ChatGPT, Gemini, Copilot, and others.
+An AI skill that reviews the README of a replication package against the [Template README](https://social-science-data-editors.github.io/template_README/template-README.html), and tells you what a replicator would miss. Works with any AI assistant.
 
 +++ {"kind": "justified"}
 

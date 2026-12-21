@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Build distributables from skills/readme-review:
 #   prompts/readme-review-prompt.md  single-file prompt for chat tools without skill support
-#   dist/readme-review.zip           skill bundle for claude.ai / Claude Code upload
+#   dist/readme-review.zip           skill bundle for tools that take a skill upload
 #   feedback/questions.md            from feedback/survey-spec.json (also done by survey-questions.yml)
 #   docs/site.json                   version, links, approvers shown on the website
 # Usage: scripts/build.sh            (run from repo root)
