@@ -26,7 +26,7 @@ The skill has **no code** and makes **no network calls**. Whatever you give your
 
 - The skill tells the assistant not to run the replication code.
 - It never modifies your README. It writes two new files: `README-review.md` and, in edit mode, `README-ai-edited.md`.
-- Coding agents (Claude Code, Codex, Copilot agent mode, Cursor) can run commands on your machine. Keep their approval prompts on, and point them at a copy of the package.
+- Coding agents can run commands on your machine. Keep their approval prompts on, and point them at a copy of the package.
 :::
 
 :::{dropdown} What exactly am I installing? — Five Markdown files and two one-line text files.

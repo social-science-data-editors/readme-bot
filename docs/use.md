@@ -13,20 +13,20 @@ title: How to use it
 ::::{grid} 1 1 3 3
 :class: col-page-right
 
-:::{card} Claude Code (or another agent that reads skills)
-:header: Coding agent
+:::{card} Coding agent
+:header: Agent that reads skills
 
 1. Open the package folder.
 2. Ask: _"Review the README in this package."_
 :::
 
-:::{card} claude\.ai
+:::{card} Chat with skill upload
 :header: Chat with skills
 
 1. In a new chat, attach your README (and the package zip or a file listing). Ask for a review.
 :::
 
-:::{card} ChatGPT, Gemini, Copilot, others
+:::{card} Any other chatbot
 :header: Any chatbot
 
 1. Download [`readme-review-prompt.md`](https://raw.githubusercontent.com/social-science-data-editors/readme-bot/main/prompts/readme-review-prompt.md), then paste it into a new chat or attach it.
